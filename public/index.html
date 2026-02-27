@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MineGate | Free Minecraft Hosting</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <h1>MineGate</h1>
+        <nav>
+          <button id="loginBtn" class="btn ghost">Login</button>
+          <button id="registerBtn" class="btn">Register</button>
+          <button id="dashboardBtn" class="btn ghost hidden">Dashboard</button>
+          <button id="moderationBtn" class="btn ghost hidden">Moderation</button>
+          <button id="logoutBtn" class="btn danger hidden">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p id="flash" class="flash hidden"></p>
+
+      <section id="homeSection">
+        <h2>Free Minecraft hosting listings with moderation</h2>
+        <p>Only moderator-approved servers appear publicly. Create an account, submit your host, and wait for moderation review.</p>
+        <h3>Approved Servers</h3>
+        <div id="approvedGrid" class="grid"></div>
+      </section>
+
+      <section id="authSection" class="panel hidden">
+        <h2 id="authTitle">Login</h2>
+        <form id="authForm">
+          <label>Username <input name="username" required minlength="3" /></label>
+          <label>Password <input name="password" type="password" required minlength="6" /></label>
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </section>
+
+      <section id="dashboardSection" class="panel hidden">
+        <h2>User Dashboard</h2>
+        <form id="submitServerForm">
+          <label>Server name <input name="serverName" required minlength="3" /></label>
+          <label>Server address <input name="serverAddress" required placeholder="play.example.net:25565" /></label>
+          <label>Description <textarea name="description" minlength="15" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Submit for moderation</button>
+        </form>
+        <h3>Your submissions</h3>
+        <div id="myServers" class="grid"></div>
+      </section>
+
+      <section id="moderationSection" class="panel hidden">
+        <h2>Moderation Queue</h2>
+        <div id="pendingGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "simpleat",
+  "version": "1.0.0",
+  "description": "Minecraft free hosting website with auth and moderation",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
