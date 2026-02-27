@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #e5edff;
+}
+.container { width: min(1000px, 92%); margin: auto; }
+.topbar { background: #111d36; border-bottom: 1px solid #263b65; }
+.nav-wrap { display: flex; justify-content: space-between; align-items: center; }
+nav { display: flex; gap: 8px; }
+.btn { background: #3f8cff; color: white; border: 0; padding: 8px 12px; border-radius: 6px; cursor: pointer; }
+.btn.ghost { background: transparent; border: 1px solid #4a699e; }
+.btn.danger { background: #e05757; }
+.hidden { display: none; }
+main { padding: 20px 0 30px; }
+.panel, .card {
+  border: 1px solid #2d4066;
+  border-radius: 10px;
+  padding: 12px;
+  background: #141f38;
+}
+label { display: block; margin-bottom: 10px; }
+input, textarea {
+  width: 100%;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #38507f;
+  background: #0f172b;
+  color: #dbe7ff;
+  padding: 8px;
+}
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.flash { padding: 10px; border-radius: 6px; }
+.flash.error { background: #5a2323; }
+.flash.success { background: #1c553a; }
+.status.approved { color: #5ddd93; text-transform: capitalize; }
+.status.pending { color: #ffd363; text-transform: capitalize; }
+.status.rejected { color: #ff8383; text-transform: capitalize; }
+.mod-actions { display: flex; gap: 8px; margin-top: 8px; }
